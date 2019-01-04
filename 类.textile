@@ -8,9 +8,6 @@ class human{
   public static $money="2000";
   public $name = 'leo';
   public $age = '25';
-  public function __construct($name,$age){
-    $this->name=$name;
-    $this->age=$age;
   }
 }
 
