@@ -29,3 +29,5 @@ class human{
     $this->age=$age;
   }
 }
+
+https://www.cnblogs.com/xzj8023tp/p/6280474.html
