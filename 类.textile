@@ -12,3 +12,12 @@ class human{
 }
 
 echo human::$money;
+
+construct函数
+设置默认参数
+class human{
+  public function __construct($name="tom",$age="20"){
+    $this->name=$name;
+    $this->age=$age;
+  }
+}
