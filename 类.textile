@@ -31,3 +31,13 @@ class human{
 }
 
 https://www.cnblogs.com/xzj8023tp/p/6280474.html
+class Dog{
+    public function __construct($name){
+        echo '狗名叫 ', $name, '.';
+    }
+    public static function makedog($name){
+        echo "haha";
+    }
+}
+ 
+$dog = Dog::makedog('狼');
