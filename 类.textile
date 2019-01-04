@@ -1,19 +1,27 @@
+1.基本
 public
 private 
 protected
-self
-this
+2.组合
+public static
+private static
+protected static
 类属性的调用
 class human{
   public static $money="2000";
-  public $name = 'leo';
-  public $age = '25';
   }
-}
 
 echo human::$money;
 
-construct函数
+这样写时
+
+class human{
+  private static $money="2000";
+必须在human类的内部
+
+ self::$money的方式调用
+
+3.construct函数
 设置默认参数
 class human{
   public function __construct($name="tom",$age="20"){
