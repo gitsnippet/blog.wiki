@@ -34,7 +34,7 @@ class human{
 ```
 https://www.cnblogs.com/xzj8023tp/p/6280474.html
 
-````
+```
 class Math
 {
     public static function ceil($value)
