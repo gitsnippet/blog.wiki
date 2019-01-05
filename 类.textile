@@ -7,7 +7,7 @@ public static
 private static
 protected static
 类属性的调用
-```
+```php
 class human{
   public static $money="2000";
   }
