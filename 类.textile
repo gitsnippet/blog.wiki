@@ -36,13 +36,13 @@ https://www.cnblogs.com/xzj8023tp/p/6280474.html
 ````
 class Dog{
     public function __construct($name){
-        echo '狗名叫 ', $name, '.';
+        echo 'the dog name is  ', $name, '.';
     }
     public static function makedog($name){
-        echo "haha";
+        echo "i am a wolf";
     }
 }
 
-$dog = Dog::makedog('狼');
+$dog = Dog::makedog('wolf');
 ``` `
 https://www.cnblogs.com/yuyu1993/p/5576010.html
