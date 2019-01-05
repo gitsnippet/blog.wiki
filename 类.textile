@@ -42,7 +42,7 @@ class Dog{
         echo "haha";
     }
 }
-``` 
-$dog = Dog::makedog('狼');
 
+$dog = Dog::makedog('狼');
+``` 
 https://www.cnblogs.com/yuyu1993/p/5576010.html
