@@ -19,9 +19,9 @@ echo human::$money;
 class human{
   private static $money="2000";
 必须在human类的内部
-```
- self::$money的方式调用
 
+ self::$money的方式调用
+```
 3.construct函数
 设置默认参数
 ```
